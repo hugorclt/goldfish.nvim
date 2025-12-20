@@ -1,0 +1,1147 @@
+[
+  {
+    "command": "h",
+    "description": "move cursor left",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "j",
+    "description": "move cursor down",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "k",
+    "description": "move cursor up",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "l",
+    "description": "move cursor right",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "gj",
+    "description": "move cursor down (multi-line text)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "gk",
+    "description": "move cursor up (multi-line text)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "w",
+    "description": "jump forwards to the start of a word",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "W",
+    "description": "jump forwards to the start of a word (words can contain punctuation)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "e",
+    "description": "jump forwards to the end of a word",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "E",
+    "description": "jump forwards to the end of a word (words can contain punctuation)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "b",
+    "description": "jump backwards to the start of a word",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "B",
+    "description": "jump backwards to the start of a word (words can contain punctuation)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "ge",
+    "description": "jump backwards to the end of a word",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "gE",
+    "description": "jump backwards to the end of a word (words can contain punctuation)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "H",
+    "description": "move to top of screen",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "M",
+    "description": "move to middle of screen",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "L",
+    "description": "move to bottom of screen",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "0",
+    "description": "jump to the start of the line",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "^",
+    "description": "jump to the first non-blank character of the line",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "$",
+    "description": "jump to the end of the line",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "g_",
+    "description": "jump to the last non-blank character of the line",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "gg",
+    "description": "go to the first line of the document",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "G",
+    "description": "go to the last line of the document",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "5G",
+    "description": "go to line 5",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "gd",
+    "description": "move to local declaration",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "gD",
+    "description": "move to global declaration",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "fx",
+    "description": "jump to next occurrence of character x",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "tx",
+    "description": "jump to before next occurrence of character x",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "Fx",
+    "description": "jump to the previous occurrence of character x",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "Tx",
+    "description": "jump to after previous occurrence of character x",
+    "category": "cursorMovement"
+  },
+  {
+    "command": ";",
+    "description": "repeat previous f, t, F or T movement",
+    "category": "cursorMovement"
+  },
+  {
+    "command": ",",
+    "description": "repeat previous f, t, F or T movement, backwards",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "}",
+    "description": "jump to next paragraph (or function/block, when editing code)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "{",
+    "description": "jump to previous paragraph (or function/block, when editing code)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "zz",
+    "description": "center cursor on screen",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "zt",
+    "description": "position cursor on top of the screen",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "zb",
+    "description": "position cursor on bottom of the screen",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "<C-e>",
+    "description": "move screen down one line (without moving cursor)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "<C-y>",
+    "description": "move screen up one line (without moving cursor)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "<C-b>",
+    "description": "move screen up one page (cursor to last line)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "<C-f>",
+    "description": "move screen down one page (cursor to first line)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "<C-u>",
+    "description": "move cursor and screen up 1/2 page",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "<C-d>",
+    "description": "move cursor and screen down 1/2 page",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "%",
+    "description": "move cursor to matching character (default supported pairs: '()', '{}', '[]' - use <code>:h matchpairs</code> in vim for more info)",
+    "category": "cursorMovement"
+  },
+  {
+    "command": "i",
+    "description": "insert before the cursor",
+    "category": "insertMode"
+  },
+  {
+    "command": "I",
+    "description": "insert at the beginning of the line",
+    "category": "insertMode"
+  },
+  {
+    "command": "a",
+    "description": "insert (append) after the cursor",
+    "category": "insertMode"
+  },
+  {
+    "command": "A",
+    "description": "insert (append) at the end of the line",
+    "category": "insertMode"
+  },
+  {
+    "command": "o",
+    "description": "append (open) a new line below the current line",
+    "category": "insertMode"
+  },
+  {
+    "command": "O",
+    "description": "append (open) a new line above the current line",
+    "category": "insertMode"
+  },
+  {
+    "command": "ea",
+    "description": "insert (append) at the end of the word",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-h>",
+    "description": "delete the character before the cursor during insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-w>",
+    "description": "delete word before the cursor during insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-j>",
+    "description": "add a line break at the cursor position during insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-t>",
+    "description": "indent (move right) line one shiftwidth during insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-d>",
+    "description": "de-indent (move left) line one shiftwidth during insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-n>",
+    "description": "insert (auto-complete) next match before the cursor during insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-p>",
+    "description": "insert (auto-complete) previous match before the cursor during insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-r>x",
+    "description": "insert the contents of register x",
+    "category": "insertMode"
+  },
+  {
+    "command": "<C-o>x",
+    "description": "Temporarily enter normal mode to issue one normal-mode command x.",
+    "category": "insertMode"
+  },
+  {
+    "command": "Esc",
+    "description": "exit insert mode",
+    "category": "insertMode"
+  },
+  {
+    "command": "r",
+    "description": "replace a single character.",
+    "category": "editing"
+  },
+  {
+    "command": "R",
+    "description": "replace more than one character, until <kbd>ESC</kbd> is pressed.",
+    "category": "editing"
+  },
+  {
+    "command": "J",
+    "description": "join line below to the current one with one space in between",
+    "category": "editing"
+  },
+  {
+    "command": "gJ",
+    "description": "join line below to the current one without space in between",
+    "category": "editing"
+  },
+  {
+    "command": "gwip",
+    "description": "reflow paragraph",
+    "category": "editing"
+  },
+  {
+    "command": "g~",
+    "description": "switch case up to motion",
+    "category": "editing"
+  },
+  {
+    "command": "gu",
+    "description": "change to lowercase up to motion",
+    "category": "editing"
+  },
+  {
+    "command": "gU",
+    "description": "change to uppercase up to motion",
+    "category": "editing"
+  },
+  {
+    "command": "cc",
+    "description": "change (replace) entire line",
+    "category": "editing"
+  },
+  {
+    "command": "c$",
+    "description": "change (replace) to the end of the line",
+    "category": "editing"
+  },
+  {
+    "command": "ciw",
+    "description": "change (replace) entire word",
+    "category": "editing"
+  },
+  {
+    "command": "cw",
+    "description": "change (replace) to the end of the word",
+    "category": "editing"
+  },
+  {
+    "command": "s",
+    "description": "delete character and substitute text (same as cl)",
+    "category": "editing"
+  },
+  {
+    "command": "S",
+    "description": "delete line and substitute text (same as cc)",
+    "category": "editing"
+  },
+  {
+    "command": "xp",
+    "description": "transpose two letters (delete and paste)",
+    "category": "editing"
+  },
+  {
+    "command": "u",
+    "description": "undo",
+    "category": "editing"
+  },
+  {
+    "command": "U",
+    "description": "restore (undo) last changed line",
+    "category": "editing"
+  },
+  {
+    "command": "<C-r>",
+    "description": "redo",
+    "category": "editing"
+  },
+  {
+    "command": ".",
+    "description": "repeat last command",
+    "category": "editing"
+  },
+  {
+    "command": "v",
+    "description": "start visual mode, mark lines, then do a command (like y-yank)",
+    "category": "markingText"
+  },
+  {
+    "command": "V",
+    "description": "start linewise visual mode",
+    "category": "markingText"
+  },
+  {
+    "command": "o",
+    "description": "move to other end of marked area",
+    "category": "markingText"
+  },
+  {
+    "command": "<C-v>",
+    "description": "start visual block mode",
+    "category": "markingText"
+  },
+  {
+    "command": "O",
+    "description": "move to other corner of block",
+    "category": "markingText"
+  },
+  {
+    "command": "aw",
+    "description": "mark a word",
+    "category": "markingText"
+  },
+  {
+    "command": "ab",
+    "description": "a block with ()",
+    "category": "markingText"
+  },
+  {
+    "command": "aB",
+    "description": "a block with {}",
+    "category": "markingText"
+  },
+  {
+    "command": "at",
+    "description": "a block with <> tags",
+    "category": "markingText"
+  },
+  {
+    "command": "ib",
+    "description": "inner block with ()",
+    "category": "markingText"
+  },
+  {
+    "command": "iB",
+    "description": "inner block with {}",
+    "category": "markingText"
+  },
+  {
+    "command": "it",
+    "description": "inner block with <> tags",
+    "category": "markingText"
+  },
+  {
+    "command": "Esc",
+    "description": "exit visual mode",
+    "category": "markingText"
+  },
+  {
+    "command": ">",
+    "description": "shift text right",
+    "category": "visualCommands"
+  },
+  {
+    "command": "<",
+    "description": "shift text left",
+    "category": "visualCommands"
+  },
+  {
+    "command": "y",
+    "description": "yank (copy) marked text",
+    "category": "visualCommands"
+  },
+  {
+    "command": "d",
+    "description": "delete marked text",
+    "category": "visualCommands"
+  },
+  {
+    "command": "~",
+    "description": "switch case",
+    "category": "visualCommands"
+  },
+  {
+    "command": "u",
+    "description": "change marked text to lowercase",
+    "category": "visualCommands"
+  },
+  {
+    "command": "U",
+    "description": "change marked text to uppercase",
+    "category": "visualCommands"
+  },
+  {
+    "command": ":reg",
+    "description": "show registers content",
+    "category": "registers"
+  },
+  {
+    "command": "\"xp",
+    "description": "paste contents of register x",
+    "category": "registers"
+  },
+  {
+    "command": "\"xy",
+    "description": "yank into register x",
+    "category": "registers"
+  },
+  {
+    "command": "\"+y",
+    "description": "yank into the system clipboard register",
+    "category": "registers"
+  },
+  {
+    "command": "\"+p",
+    "description": "paste from the system clipboard register",
+    "category": "registers"
+  },
+  {
+    "command": ":marks",
+    "description": "list of marks",
+    "category": "marks"
+  },
+  {
+    "command": "ma",
+    "description": "set current position for mark A",
+    "category": "marks"
+  },
+  {
+    "command": "`a",
+    "description": "jump to position of mark A",
+    "category": "marks"
+  },
+  {
+    "command": "y'a",
+    "description": "yank text to position of mark A",
+    "category": "marks"
+  },
+  {
+    "command": "`0",
+    "description": "go to the position where Vim was previously exited",
+    "category": "marks"
+  },
+  {
+    "command": "`'",
+    "description": "go to the position when last editing this file",
+    "category": "marks"
+  },
+  {
+    "command": "`.",
+    "description": "go to the position of the last change in this file",
+    "category": "marks"
+  },
+  {
+    "command": "``",
+    "description": "go to the position before the last jump",
+    "category": "marks"
+  },
+  {
+    "command": ":jumps",
+    "description": "list of jumps",
+    "category": "marks"
+  },
+  {
+    "command": "<C-i>",
+    "description": "go to newer position in jump list",
+    "category": "marks"
+  },
+  {
+    "command": "<C-o>",
+    "description": "go to older position in jump list",
+    "category": "marks"
+  },
+  {
+    "command": ":changes",
+    "description": "list of changes",
+    "category": "marks"
+  },
+  {
+    "command": "g,",
+    "description": "go to newer position in change list",
+    "category": "marks"
+  },
+  {
+    "command": "g;",
+    "description": "go to older position in change list",
+    "category": "marks"
+  },
+  {
+    "command": "<C-]>",
+    "description": "jump to the tag under cursor",
+    "category": "marks"
+  },
+  {
+    "command": "qa",
+    "description": "record macro a",
+    "category": "macros"
+  },
+  {
+    "command": "q",
+    "description": "stop recording macro",
+    "category": "macros"
+  },
+  {
+    "command": "@a",
+    "description": "run macro a",
+    "category": "macros"
+  },
+  {
+    "command": "@@",
+    "description": "rerun last run macro",
+    "category": "macros"
+  },
+  {
+    "command": ":h",
+    "description": "open help for keyword",
+    "category": "global"
+  },
+  {
+    "command": ":w",
+    "description": "save file as",
+    "category": "global"
+  },
+  {
+    "command": ":q",
+    "description": "close current pane",
+    "category": "global"
+  },
+  {
+    "command": "K",
+    "description": "open man page for word under the cursor",
+    "category": "global"
+  },
+  {
+    "command": ":terminal",
+    "description": "open a terminal window",
+    "category": "global"
+  },
+  {
+    "command": "yy",
+    "description": "yank (copy) a line",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "2yy",
+    "description": "yank (copy) 2 lines",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "yw",
+    "description": "yank (copy) the characters of the word from the cursor position to the start of the next word",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "yiw",
+    "description": "yank (copy) word under the cursor",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "yaw",
+    "description": "yank (copy) word under the cursor and the space after or before it",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "y$",
+    "description": "yank (copy) to end of line",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "p",
+    "description": "put (paste) the clipboard after cursor",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "P",
+    "description": "put (paste) before cursor",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "gp",
+    "description": "put (paste) the clipboard after cursor and leave cursor after the new text",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "gP",
+    "description": "put (paste) before cursor and leave cursor after the new text",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "dd",
+    "description": "delete (cut) a line",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "2dd",
+    "description": "delete (cut) 2 lines",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "dw",
+    "description": "delete (cut) the characters of the word from the cursor position to the start of the next word",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "diw",
+    "description": "delete (cut) word under the cursor",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "daw",
+    "description": "delete (cut) word under the cursor and the space after or before it",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "d$",
+    "description": "delete (cut) to the end of the line",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": "x",
+    "description": "delete (cut) character",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": ":3,5d",
+    "description": "delete lines starting from 3 to 5",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": ":g/pattern/d",
+    "description": "delete all lines containing pattern",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": ":v/pattern/d",
+    "description": "delete all lines not containing pattern",
+    "category": "cutAndPaste"
+  },
+  {
+    "command": ">>",
+    "description": "indent (move right) line one shiftwidth",
+    "category": "indentText"
+  },
+  {
+    "command": "<<",
+    "description": "de-indent (move left) line one shiftwidth",
+    "category": "indentText"
+  },
+  {
+    "command": ">%",
+    "description": "indent a block with () or {} (cursor on brace)",
+    "category": "indentText"
+  },
+  {
+    "command": ">ib",
+    "description": "indent inner block with ()",
+    "category": "indentText"
+  },
+  {
+    "command": ">at",
+    "description": "indent a block with <> tags",
+    "category": "indentText"
+  },
+  {
+    "command": "3==",
+    "description": "re-indent 3 lines",
+    "category": "indentText"
+  },
+  {
+    "command": "=%",
+    "description": "re-indent a block with () or {} (cursor on brace)",
+    "category": "indentText"
+  },
+  {
+    "command": "=iB",
+    "description": "re-indent inner block with {}",
+    "category": "indentText"
+  },
+  {
+    "command": "gg=G",
+    "description": "re-indent entire buffer",
+    "category": "indentText"
+  },
+  {
+    "command": "]p",
+    "description": "paste and adjust indent to current line",
+    "category": "indentText"
+  },
+  {
+    "command": "<%",
+    "description": "de-indent a block with () or {} (cursor on brace)",
+    "category": "indentText"
+  },
+  {
+    "command": ":w",
+    "description": "write (save) the file, but don't exit",
+    "category": "exiting"
+  },
+  {
+    "command": ":w !sudo tee %",
+    "description": "write out the current file using sudo",
+    "category": "exiting"
+  },
+  {
+    "command": ":wq",
+    "description": "write (save) and quit",
+    "category": "exiting"
+  },
+  {
+    "command": ":x",
+    "description": "write (save) and quit",
+    "category": "exiting"
+  },
+  {
+    "command": ":q",
+    "description": "quit (fails if there are unsaved changes)",
+    "category": "exiting"
+  },
+  {
+    "command": ":q!",
+    "description": "quit and throw away unsaved changes",
+    "category": "exiting"
+  },
+  {
+    "command": ":wqa",
+    "description": "write (save) and quit on all tabs",
+    "category": "exiting"
+  },
+  {
+    "command": "/",
+    "description": "search for pattern",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": "?",
+    "description": "search backward for pattern",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": "\\v",
+    "description": "'very magic' pattern: non-alphanumeric characters are interpreted as special regex symbols (no escaping needed)",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": "n",
+    "description": "repeat search in same direction",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": "N",
+    "description": "repeat search in opposite direction",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": ":%s/old/new/g",
+    "description": "replace all old with new throughout file",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": ":%s/old/new/gc",
+    "description": "replace all old with new throughout file with confirmations",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": ":noh",
+    "description": "remove highlighting of search matches",
+    "category": "searchAndReplace"
+  },
+  {
+    "command": ":vimgrep",
+    "description": "search for pattern in multiple files",
+    "category": "searchMultipleFiles"
+  },
+  {
+    "command": ":cn",
+    "description": "jump to the next match",
+    "category": "searchMultipleFiles"
+  },
+  {
+    "command": ":cp",
+    "description": "jump to the previous match",
+    "category": "searchMultipleFiles"
+  },
+  {
+    "command": ":copen",
+    "description": "open a window containing the list of matches",
+    "category": "searchMultipleFiles"
+  },
+  {
+    "command": ":cclose",
+    "description": "close the quickfix window",
+    "category": "searchMultipleFiles"
+  },
+  {
+    "command": ":e",
+    "description": "edit a file in a new buffer",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":bnext",
+    "description": "go to the next buffer",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":bprev",
+    "description": "go to the previous buffer",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":ls",
+    "description": "list all open buffers",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":bd",
+    "description": "delete a buffer (close a file)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":b",
+    "description": "go to a buffer by index #",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":b",
+    "description": "go to a buffer by file",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":sp",
+    "description": "open a file in a new buffer and split window",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":vsp",
+    "description": "open a file in a new buffer and vertically split window",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":vert ba",
+    "description": "edit all buffers as vertical windows",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":tab ba",
+    "description": "edit all buffers as tabs",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>s",
+    "description": "split window",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>v",
+    "description": "split window vertically",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>w",
+    "description": "switch windows",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>q",
+    "description": "quit a window",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>x",
+    "description": "exchange current window with next one",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>=",
+    "description": "make all windows equal height & width",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>h",
+    "description": "move cursor to the left window (vertical split)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>l",
+    "description": "move cursor to the right window (vertical split)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>j",
+    "description": "move cursor to the window below (horizontal split)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>k",
+    "description": "move cursor to the window above (horizontal split)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>H",
+    "description": "make current window full height at far left (leftmost vertical window)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>L",
+    "description": "make current window full height at far right (rightmost vertical window)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>J",
+    "description": "make current window full width at the very bottom (bottommost horizontal window)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": "<C-w>K",
+    "description": "make current window full width at the very top (topmost horizontal window)",
+    "category": "workingWithMultipleFiles"
+  },
+  {
+    "command": ":tabnew",
+    "description": "open a file in a new tab",
+    "category": "tabs"
+  },
+  {
+    "command": "<C-w>T",
+    "description": "move the current split window into its own tab",
+    "category": "tabs"
+  },
+  {
+    "command": "gt",
+    "description": "move to the next tab",
+    "category": "tabs"
+  },
+  {
+    "command": "gT",
+    "description": "move to the previous tab",
+    "category": "tabs"
+  },
+  {
+    "command": "{i}gt",
+    "description": "move to tab number #",
+    "category": "tabs"
+  },
+  {
+    "command": ":tabmove",
+    "description": "move current tab to the #th position (indexed from 0)",
+    "category": "tabs"
+  },
+  {
+    "command": ":tabc",
+    "description": "close the current tab and all its windows",
+    "category": "tabs"
+  },
+  {
+    "command": ":tabo",
+    "description": "close all tabs except for the current one",
+    "category": "tabs"
+  },
+  {
+    "command": ":tabdo",
+    "description": "run the <code>command</code> on all tabs (e.g. <code>:tabdo q</code> - closes all opened tabs)",
+    "category": "tabs"
+  },
+  {
+    "command": "zf",
+    "description": "manually define a fold up to motion",
+    "category": "diff"
+  },
+  {
+    "command": "zd",
+    "description": "delete fold under the cursor",
+    "category": "diff"
+  },
+  {
+    "command": "za",
+    "description": "toggle fold under the cursor",
+    "category": "diff"
+  },
+  {
+    "command": "zo",
+    "description": "open fold under the cursor",
+    "category": "diff"
+  },
+  {
+    "command": "zc",
+    "description": "close fold under the cursor",
+    "category": "diff"
+  },
+  {
+    "command": "zr",
+    "description": "reduce (open) all folds by one level",
+    "category": "diff"
+  },
+  {
+    "command": "zm",
+    "description": "fold more (close) all folds by one level",
+    "category": "diff"
+  },
+  {
+    "command": "zi",
+    "description": "toggle folding functionality",
+    "category": "diff"
+  },
+  {
+    "command": "]c",
+    "description": "jump to start of next change",
+    "category": "diff"
+  },
+  {
+    "command": "[c",
+    "description": "jump to start of previous change",
+    "category": "diff"
+  },
+  {
+    "command": "do",
+    "description": "obtain (get) difference (from other buffer)",
+    "category": "diff"
+  },
+  {
+    "command": "dp",
+    "description": "put difference (to other buffer)",
+    "category": "diff"
+  },
+  {
+    "command": ":diffthis",
+    "description": "make current window part of diff",
+    "category": "diff"
+  },
+  {
+    "command": ":diffupdate",
+    "description": "update differences",
+    "category": "diff"
+  },
+  {
+    "command": ":diffoff",
+    "description": "switch off diff mode for current window",
+    "category": "diff"
+  }
+]
